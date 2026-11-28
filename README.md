@@ -1,2 +1,2 @@
 # asliddin-menin-birinchiishim
-menin
+menin bu ishti aslidin  bilan yasadim
