@@ -1,0 +1,2 @@
+# asliddin-menin-birinchiishim
+menin
